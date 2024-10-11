@@ -1,7 +1,7 @@
 export const dataPortfolioJob = [
   {
     company: "Greenomina",
-    url: "https://pnre.surge.sh/",
+    url: "https://greenomina.surge.sh/",
     year: "2024",
     based: ["Astrojs"],
   },
@@ -25,7 +25,7 @@ export const dataPortfolioJob = [
   },
   {
     company: "Walimatul Urs",
-    url: "https://www.walimatulurs-rf.online",
+    url: "https://farah-wedding-6p08b7i1i-caturteguhok.vercel.app/",
     year: "2023",
     based: ["NextJS", "Emotion", "Firebase"],
   },
