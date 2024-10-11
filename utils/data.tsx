@@ -25,7 +25,7 @@ export const dataPortfolioJob = [
   },
   {
     company: "Walimatul Urs",
-    url: "https://farah-wedding-6p08b7i1i-caturteguhok.vercel.app/",
+    url: "https://bit.ly/walimatul-urs-fr",
     year: "2023",
     based: ["NextJS", "Emotion", "Firebase"],
   },
