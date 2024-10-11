@@ -1,0 +1,75 @@
+{
+  "compilerOptions": {
+    "allowSyntheticDefaultImports": true,
+    "target": "es2018",
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
+    "sourceMap": true,
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": false,
+    "forceConsistentCasingInFileNames": true,
+    "noEmit": false,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noImplicitAny": false,
+    "jsx": "preserve",
+    // "suppressImplicitAnyIndexErrors": true,
+    "baseUrl": ".",
+    "noUnusedLocals": false,
+    "paths": {
+      "@api/*": [
+        "./api/*"
+      ],
+      "@pages/*": [
+        "./pages/*"
+      ],
+      "@components": [
+        "./components/index.tsx"
+      ],
+      "@containers/*": [
+        "./containers/*"
+      ],
+      "@helpers/*": [
+        "./helpers/*"
+      ],
+      "@utils/*": [
+        "./utils/*"
+      ],
+      "@interfaces/*": [
+        "./interfaces/*"
+      ],
+      "@layouts": [
+        "./layouts/index.tsx"
+      ],
+      "@dummies": [
+        "./dummies/*"
+      ],
+      "@assets": [
+        "./assets/*"
+      ]
+    },
+    "outDir": "./dist/",
+    "incremental": true
+  },
+  "exclude": [
+    "node_modules",
+    "build",
+    "scripts",
+    "acceptance-tests",
+    "webpack",
+    "jest",
+    "src/setupTests.ts"
+  ],
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx"
+  ]
+}

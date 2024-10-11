@@ -1,0 +1,88 @@
+@import '@fortawesome/fontawesome-free/css/fontawesome.min.css';
+@keyframes fade-in {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+@keyframes fade-out {
+  0% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes scoot-up {
+  0% {
+    margin-bottom: -100px;
+  }
+  100% {
+    margin-top: 0;
+  }
+}
+@keyframes scoot-down {
+  0% {
+    margin-bottom: 100px;
+  }
+  100% {
+    margin-top: 0;
+  }
+}
+.modal__overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 99999;
+}
+
+.modal__overlay.active {
+  display: block;
+  opacity: 1;
+}
+
+.modal__overlay.inactive {
+  display: none;
+  opacity: 0;
+  animation: scoot-down 0.2s;
+}
+
+.modal {
+  position: fixed;
+  bottom: 0;
+  padding: 40px 20px;
+  background: #f8f8f8;
+  text-align: left;
+  box-shadow: 0px 0px 38px rgba(0, 0, 0, 0.2);
+  max-width: 720px;
+  z-index: 99999;
+  animation: fade-out 0.4s;
+}
+
+.modal__overlay .modal {
+  bottom: 0;
+  left: 50%;
+  animation: scoot-up 0.2s;
+  animation-timing-function: ease-out;
+  transform-origin: 50% 0px;
+  transform: translate(-50%, 0);
+}
+
+.modal__close {
+  position: absolute;
+  top: 40px;
+  right: 20px;
+}
+
+.modal__overlay-close {
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  left: 0;
+  top: 0;
+}/*# sourceMappingURL=index.css.map */
