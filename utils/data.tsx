@@ -1,7 +1,7 @@
 export const dataPortfolioJob = [
   {
     company: "Greenomina",
-    url: "https://greenomina.surge.sh/",
+    url: "https://green-o-mina.surge.sh/",
     year: "2024",
     based: ["Astrojs"],
   },
@@ -25,16 +25,16 @@ export const dataPortfolioJob = [
   },
   {
     company: "Walimatul Urs",
-    url: "https://bit.ly/walimatul-urs-fr",
+    url: "https://walimatulurs-rf.vercel.app/",
     year: "2023",
     based: ["NextJS", "Emotion", "Firebase"],
   },
-  {
-    company: "Apjapi",
-    url: "https://apjapi.org",
-    year: "2023",
-    based: ["Wordpress"],
-  },
+  // {
+  //   company: "Apjapi",
+  //   url: "https://apjapi.org",
+  //   year: "2023",
+  //   based: ["Wordpress"],
+  // },
   {
     company: "Apseri Solusi Prima",
     url: "https://apserisolusiprima.com",
