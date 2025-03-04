@@ -28,12 +28,8 @@ const ExperiencePartial: NextPage = () => {
         <EventStyled>
           <EventItemStyled isFirst>
             <div>
-              <h2 style={{ textTransform: "uppercase" }}>
-                PT Bhinneka Mentaridimensi
-                <br />
-                (bhinneka.com)
-              </h2>
-              <h3>UI Engineer</h3>
+              <h2 style={{ textTransform: "uppercase" }}>PT BAIK</h2>
+              <h3 style={{ whiteSpace: "nowrap" }}>Freelancer UI & Frontend</h3>
             </div>
           </EventItemStyled>
           <span />

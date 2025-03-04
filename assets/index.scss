@@ -1,4 +1,4 @@
-@import '@fortawesome/fontawesome-free/css/fontawesome.min.css';
+@import "@fortawesome/fontawesome-free/css/fontawesome.min.css";
 
 @keyframes fade-in {
   0% {
@@ -40,13 +40,38 @@
   }
 }
 
+.plus-more {
+  margin: 100px;
+  display: block;
+  width: 22px;
+  height: 22px;
+  background: white;
+  cursor: pointer;
+  box-shadow: 0 0 0 rgba(204, 169, 44, 0.9);
+  animation: plus-animation 2s infinite;
+  position: absolute !important;
+  top: 0;
+}
+
+@keyframes plus-animation {
+  0% {
+    box-shadow: 0 0 0 0 rgba(204, 169, 44, 0.9);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(204, 169, 44, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(204, 169, 44, 0);
+  }
+}
+
 .modal__overlay {
   position: fixed;
   top: 0;
   left: 0;
   right: 0;
   bottom: 0;
-  background: rgba(0, 0, 0, .4);
+  background: rgba(0, 0, 0, 0.4);
   z-index: 99999;
 }
 
@@ -58,7 +83,7 @@
 .modal__overlay.inactive {
   display: none;
   opacity: 0;
-  animation: scoot-down .2s;
+  animation: scoot-down 0.2s;
 }
 
 .modal {
@@ -67,16 +92,16 @@
   padding: 40px 20px;
   background: lighten(#dedede, 10%);
   text-align: left;
-  box-shadow: 0px 0px 38px rgba(0, 0, 0, .2);
+  box-shadow: 0px 0px 38px rgba(0, 0, 0, 0.2);
   max-width: 720px;
   z-index: 99999;
-  animation: fade-out .4s;
+  animation: fade-out 0.4s;
 }
 
 .modal__overlay .modal {
   bottom: 0;
   left: 50%;
-  animation: scoot-up .2s;
+  animation: scoot-up 0.2s;
   animation-timing-function: ease-out;
   transform-origin: 50% 0px;
   transform: translate(-50%, 0);

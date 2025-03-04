@@ -1,15 +1,39 @@
 export const dataPortfolioJob = [
   {
+    company: "BNext",
+    url: "https://bgv-one.vercel.app/en",
+    year: "2025",
+    based: ["NextJS", "Material UI"],
+  },
+  {
+    company: "iKlop",
+    url: "https://i-klop.vercel.app/",
+    year: "2025",
+    based: ["NextJS", "Material UI"],
+  },
+  {
+    company: "ION Jaya",
+    url: "https://ion-jaya.surge.sh/",
+    year: "2025",
+    based: ["HTML", "CSS", "JS"],
+  },
+  {
+    company: "Media Monitoring",
+    url: "https://unimind.vercel.app/",
+    year: "2024",
+    based: ["NextJS", "Material UI"],
+  },
+  {
     company: "Greenomina",
     url: "https://green-o-mina.surge.sh/",
     year: "2024",
-    based: ["Astrojs"],
+    based: ["HTML", "CSS", "JS"],
   },
   {
     company: "Intranet - Pertamina",
     url: "https://pnre.surge.sh/",
     year: "2024",
-    based: ["Astrojs"],
+    based: ["HTML", "CSS", "JS"],
   },
   {
     company: "MRPN - Bappenas",
@@ -24,6 +48,12 @@ export const dataPortfolioJob = [
     based: ["Laravel", "Tailwind"],
   },
   {
+    company: "PaperID",
+    url: "https://paperid.vercel.app/",
+    year: "2023",
+    based: ["NextJS", "Emotion"],
+  },
+  {
     company: "Walimatul Urs",
     url: "https://walimatulurs-rf.vercel.app/",
     year: "2023",
@@ -35,6 +65,7 @@ export const dataPortfolioJob = [
   //   year: "2023",
   //   based: ["Wordpress"],
   // },
+
   {
     company: "Apseri Solusi Prima",
     url: "https://apserisolusiprima.com",
@@ -199,6 +230,13 @@ export const dataPortfolioJob = [
 ];
 
 export const dataExperience = [
+  {
+    id: 1,
+    company: "PT Bhinneka Mentaridimensi",
+    position: "UI Engineer",
+    date: "Jan 2019 - April 2023",
+    year: "2019",
+  },
   {
     id: 2,
     company: "PT Aerofood ACS",

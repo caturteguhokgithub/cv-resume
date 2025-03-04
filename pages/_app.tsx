@@ -3,6 +3,7 @@ import { AppProps } from "next/app";
 import Head from "next/head";
 import "../assets/global.css";
 import "../assets/index.scss";
+import "animate.css";
 // import TransitionEffect3 from "components/pageTransition";
 
 const App = ({ Component, pageProps }: AppProps) => {

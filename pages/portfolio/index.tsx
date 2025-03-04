@@ -273,7 +273,7 @@ const PortfolioPage: NextPage = () => {
               <MorePortfolioButton scrolled={scrolled} onClick={open}>
                 <a
                   href="#"
-                  className="btn-flip"
+                  className="btn-flip animate__animated animate__heartBeat animate__infinite"
                   data-back="View More"
                   data-front="+"
                 ></a>
