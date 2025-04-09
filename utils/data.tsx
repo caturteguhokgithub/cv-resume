@@ -172,50 +172,106 @@ export const dataPortfolioJob = [
     based: ["HTML", "CSS", "JS"],
   },
   {
-    company: "Wedding Website Tiara & Nico",
+    company: (
+      <>
+        Wedding Website
+        <br />
+        Tiara & Nico
+      </>
+    ),
+    // company: "Wedding Website Tiara & Nico",
     url: "",
     year: "2017",
     based: ["HTML", "CSS", "JS"],
   },
   {
-    company: "Official Website Kementerian PUPR",
+    company: (
+      <>
+        Official Website
+        <br />
+        Kementerian PUPR
+      </>
+    ),
+    // company: "Official Website Kementerian PUPR",
     url: "",
     year: "2017",
     based: ["Laravel"],
   },
   {
-    company: "Convection Clothing Website CV. 913 Production",
+    company: (
+      <>
+        Convection Clothing Website
+        <br />
+        CV. 913 Production
+      </>
+    ),
+    // company: "Convection Clothing Website CV. 913 Production",
     url: "",
     year: "2017",
     based: ["HTML", "CSS", "JS"],
   },
   {
-    company: "Report Layout & Design Kementerian PUPR",
+    company: (
+      <>
+        Report Layout & Design
+        <br />
+        Kementerian PUPR
+      </>
+    ),
+    // "Report Layout & Design Kementerian PUPR",
     url: "",
     year: "2016",
     based: ["Illustrator", "Photoshop"],
   },
   //   20
   {
-    company: "Profile Website Dian Sophia",
+    company: (
+      <>
+        Profile Website
+        <br />
+        Dian Sophia
+      </>
+    ),
+    // company: "Profile Website Dian Sophia",
     url: "",
     year: "2015",
     based: ["HTML", "CSS", "JS"],
   },
   {
-    company: "Brochure Design PT. Bina Hijau Lestari",
+    company: (
+      <>
+        Brochure Design
+        <br />
+        PT. Bina Hijau Lestari
+      </>
+    ),
+    // company: "Brochure Design PT. Bina Hijau Lestari",
     url: "",
     year: "2015",
     based: ["Illustrator", "Photoshop"],
   },
   {
-    company: "Company Website PT. Bina Hijau Lestari",
+    company: (
+      <>
+        Company Website
+        <br />
+        PT. Bina Hijau Lestari
+      </>
+    ),
+    // company: "Company Website PT. Bina Hijau Lestari",
     url: "",
     year: "2015",
     based: ["HTML", "CSS", "JS"],
   },
   {
-    company: "Profile Website Ratu Dewi Imasy",
+    company: (
+      <>
+        Profile Website
+        <br />
+        Ratu Dewi Imasy
+      </>
+    ),
+    // company: "Profile Website Ratu Dewi Imasy",
     url: "",
     year: "2015",
     based: ["HTML", "CSS", "JS"],
