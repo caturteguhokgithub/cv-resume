@@ -11,56 +11,56 @@
 
 html *,
 body * {
- /* cursor: none; */
+  /* cursor: none; */
 }
 
 html {
- scroll-behavior: smooth;
+  scroll-behavior: smooth;
 }
 
 ::-webkit-scrollbar {
- width: 7px;
+  width: 7px;
 }
 
 ::-webkit-scrollbar-track {
- -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0);
+  -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0);
 }
 
 ::-webkit-scrollbar-thumb {
- background-color: rgba(0, 0, 0, 0.3);
+  background-color: rgba(0, 0, 0, 0.3);
 }
 
 body {
- /* font-family: 'Open Sans', sans-serif; */
- font-family: "Oswald", sans-serif;
- margin: 0;
- padding: 0;
- font-size: 14px;
- line-height: 1.5;
- -webkit-tap-highlight-color: transparent;
- /* overflow: hidden; */
- /* background-color: black; */
- overflow-x: hidden;
+  /* font-family: 'Open Sans', sans-serif; */
+  font-family: "Oswald", sans-serif;
+  margin: 0;
+  padding: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-tap-highlight-color: transparent;
+  /* overflow: hidden; */
+  /* background-color: black; */
+  overflow-x: hidden;
 }
 
 *,
 *::before,
 *::after {
- box-sizing: border-box;
+  box-sizing: border-box;
 }
 
 a {
- text-decoration: none;
- transition: color 0.3s;
+  text-decoration: none;
+  transition: color 0.3s;
 }
 
 a:hover {
- /* cursor: none; */
+  /* cursor: none; */
 }
 
 ul[class],
 ol[class] {
- padding: 0;
+  padding: 0;
 }
 
 body,
@@ -77,48 +77,61 @@ figcaption,
 blockquote,
 dl,
 dd {
- margin: 0;
- font-weight: 400;
+  margin: 0;
+  font-weight: 400;
 }
 
 body {
- min-height: 100vh;
- scroll-behavior: smooth;
- text-rendering: optimizeSpeed;
- line-height: 1.5;
+  min-height: 100vh;
+  scroll-behavior: smooth;
+  text-rendering: optimizeSpeed;
+  line-height: 1.5;
 }
 
 ul[class],
 ol[class] {
- list-style: none;
+  list-style: none;
 }
 
 a:not([class]) {
- text-decoration-skip-ink: auto;
+  text-decoration-skip-ink: auto;
 }
 
 article > * + * {
- margin-top: 1em;
+  margin-top: 1em;
 }
 
 input,
 button,
 textarea,
 select {
- font: inherit;
+  font: inherit;
 }
 
 .fade-in-section {
- opacity: 0;
- transform: translateY(20vh);
- visibility: hidden;
- transition: opacity 1200ms ease-out, transform 600ms ease-out,
-  visibility 1200ms ease-out;
- /* will-change: opacity, transform, visibility; */
+  opacity: 0;
+  transform: translateY(20vh);
+  visibility: hidden;
+  transition: opacity 1200ms ease-out, transform 600ms ease-out,
+    visibility 1200ms ease-out;
+  /* will-change: opacity, transform, visibility; */
 }
 
 .fade-in-section.is-visible {
- opacity: 1;
- transform: none;
- visibility: visible;
+  opacity: 1;
+  transform: none;
+  visibility: visible;
+}
+
+/* Screen reader only class for accessibility */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }

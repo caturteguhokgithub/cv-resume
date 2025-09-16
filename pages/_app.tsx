@@ -1,12 +1,22 @@
 import React from "react";
 import { AppProps } from "next/app";
 import Head from "next/head";
+import { useRouter } from "next/router";
 import "../assets/global.css";
 import "../assets/index.scss";
 import "animate.css";
 // import TransitionEffect3 from "components/pageTransition";
 
 const App = ({ Component, pageProps }: AppProps) => {
+  const router = useRouter();
+
+  // Generate canonical URL based on current route
+  const getCanonicalUrl = () => {
+    const baseUrl = "https://caturteguhok.com";
+    const path = router.asPath === "/" ? "" : router.asPath;
+    return `${baseUrl}${path}`;
+  };
+
   return (
     <>
       <Head>
@@ -31,8 +41,8 @@ const App = ({ Component, pageProps }: AppProps) => {
         <meta name="theme-color" content="#092c52" />
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <link rel="canonical" href="https://caturteguhok.com/" />
-        <meta property="og:url" content="https://caturteguhok.com/" />
+        <link rel="canonical" href={getCanonicalUrl()} />
+        <meta property="og:url" content={getCanonicalUrl()} />
         <meta
           property="og:title"
           //   content="Catur Teguh Ok | CTOK Resume | Portfolio Resume Curriculum Vitae CV Indonesia UI Engineer User Interface Web Developer Software Developer"

@@ -158,36 +158,24 @@ const IntroPage: NextPage = () => {
                   <div className="ct" id="t5">
                     <div className="ct" id="t6">
                       <ul id="menu" className={activeClass}>
-                        <a href="#t1">
-                          <li className="icon" id="uno">
-                            HOME
-                          </li>
-                        </a>
-                        <a href="#t2">
-                          <li className="icon" id="dos">
-                            RESUME
-                          </li>
-                        </a>
-                        <a href="#t3">
-                          <li className="icon" id="tres">
-                            EXPERIENCE
-                          </li>
-                        </a>
-                        <a href="#t4">
-                          <li className="icon" id="cuatro">
-                            PROJECT
-                          </li>
-                        </a>
-                        <a href="#t5">
-                          <li className="icon" id="cinco">
-                            SKILL
-                          </li>
-                        </a>
-                        <a href="#t6">
-                          <li className="icon" id="anom">
-                            PORTFOLIO
-                          </li>
-                        </a>
+                        <li className="icon" id="uno">
+                          <a href="#t1">HOME</a>
+                        </li>
+                        <li className="icon" id="dos">
+                          <a href="#t2">RESUME</a>
+                        </li>
+                        <li className="icon" id="tres">
+                          <a href="#t3">EXPERIENCE</a>
+                        </li>
+                        <li className="icon" id="cuatro">
+                          <a href="#t4">PROJECT</a>
+                        </li>
+                        <li className="icon" id="cinco">
+                          <a href="#t5">SKILL</a>
+                        </li>
+                        <li className="icon" id="anom">
+                          <a href="#t6">PORTFOLIO</a>
+                        </li>
                       </ul>
                       <div className="page" id="p1">
                         <section className="icon">

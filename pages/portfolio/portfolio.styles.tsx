@@ -535,6 +535,10 @@ export const MorePortfolioButton = styled.div<IProps>(({ scrolled }) => ({
     display: "inline-block",
     textDecoration: "none",
     textTransform: "uppercase",
+    // Ensure minimum touch target size of 44x44px
+    minHeight: "44px",
+    minWidth: "44px",
+    padding: "12px 16px",
   },
   ".btn-flip:hover:after": {
     opacity: 1,
@@ -580,6 +584,12 @@ export const MaximizeStyled = styled.div<IProps>(({ isVisible }) => ({
   zIndex: 3,
   opacity: isVisible ? 1 : 0,
   transition: isVisible ? "opacity 0.5s ease-in" : "opacity 0.5s ease-in",
+  // Ensure minimum touch target size for the link inside
+  minHeight: "44px",
+  minWidth: "44px",
+  display: "flex",
+  alignItems: "center",
+  justifyContent: "center",
 
   ".follow-img": {
     opacity: isVisible ? 1 : 0,

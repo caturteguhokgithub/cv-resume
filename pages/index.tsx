@@ -1,5 +1,6 @@
 import React from "react";
 import { NextPage } from "next";
+import Head from "next/head";
 import Layout from "./index.styles";
 import PortfolioPage from "./portfolio";
 import ResumePartial from "./partials/resume";
@@ -11,6 +12,10 @@ import ProjectPartial from "./partials/project";
 const ResumePage: NextPage = () => {
   return (
     <>
+      <Head>
+        <link rel="canonical" href="https://caturteguhok.com/" />
+        <meta property="og:url" content="https://caturteguhok.com/" />
+      </Head>
       {/* <Layout>
     <IntroPartial />
     <ResumePartial />

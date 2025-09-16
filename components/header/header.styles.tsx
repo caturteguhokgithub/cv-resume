@@ -251,7 +251,7 @@ export const TextAnimation = styled.div<IProps>(({ logoHover }) => ({
 //  }
 // `;
 
-export const HeaderLinkStyled = styled.a<IProps>(
+export const HeaderLinkStyled = styled.div<IProps>(
   ({ scrolled, hovered, showAbout }) =>
     mq({
       fontWeight: 400,
@@ -261,6 +261,13 @@ export const HeaderLinkStyled = styled.a<IProps>(
       textTransform: "uppercase",
       cursor: "pointer",
       lineHeight: "1",
+      // Ensure minimum touch target size of 44x44px
+      minHeight: "44px",
+      minWidth: "44px",
+      padding: "12px 16px",
+      display: "flex",
+      alignItems: "center",
+      justifyContent: "center",
 
       background: scrolled
         ? "linear-gradient(to right, rgba(0, 0, 200, 0), rgba(0, 0, 200, 0)), linear-gradient(to right, rgba(255, 166, 0, 0.8), rgba(255, 166, 0, 0.8), rgba(255, 166, 0, 1))"

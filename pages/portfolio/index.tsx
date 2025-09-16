@@ -91,17 +91,20 @@ const ProjectItem = ({
               onMouseEnter={handleShowAlt}
               onMouseLeave={hideShowAlt}
             >
-              <Link href={`${href}`}>
-                <a target="_blank">
-                  <MaximizeIcon fill="white" width={20} height={20} />
+              <Link
+                href={`${href}`}
+                target="_blank"
+                aria-label={`View ${company} project`}
+              >
+                <MaximizeIcon fill="white" width={24} height={24} />
+                <span className="sr-only">View {company} project</span>
 
-                  {/* <img
-                    src="https://github.com/coreDeiv/reveal-and-follow-image-on-text-hover/blob/master/cover-img.jpg?raw=true"
-                    alt="img-cover"
-                    className="follow-img"
-                    style={{ left: 0, top: 0, width: 40 }}
-                  ></img> */}
-                </a>
+                {/* <img
+                  src="https://github.com/coreDeiv/reveal-and-follow-image-on-text-hover/blob/master/cover-img.jpg?raw=true"
+                  alt="img-cover"
+                  className="follow-img"
+                  style={{ left: 0, top: 0, width: 40 }}
+                ></img> */}
               </Link>
             </MaximizeStyled>
             {/* {showAlt ? (
@@ -137,17 +140,15 @@ const ProjectItem = ({
           {/* </a> */}
         </>
       ) : (
-        <Link href={`${href}`}>
-          <a target="_blank">
-            <ProjectItemStyled
-              hovered={company}
-              onMouseEnter={handleMouseEnter}
-              onMouseLeave={handleMouseLeave}
-            >
-              <img src={background} alt="caturteguhok" />
-              {logo}
-            </ProjectItemStyled>
-          </a>
+        <Link href={`${href}`} target="_blank">
+          <ProjectItemStyled
+            hovered={company}
+            onMouseEnter={handleMouseEnter}
+            onMouseLeave={handleMouseLeave}
+          >
+            <img src={background} alt="caturteguhok" />
+            {logo}
+          </ProjectItemStyled>
         </Link>
       )}
     </>
@@ -276,17 +277,16 @@ const PortfolioPage: NextPage = () => {
                   className="btn-flip animate__animated animate__heartBeat animate__infinite"
                   data-back="View More"
                   data-front="+"
-                ></a>
+                  aria-label="View More Portfolio Items"
+                >
+                  <span className="sr-only">View More Portfolio Items</span>
+                </a>
               </MorePortfolioButton>
             </Container>
           </ContentWrapperStyled>
         </Layout>
       </WindowScroll>
-      <AnimatePresence
-        initial={false}
-        mode="wait"
-        onExitComplete={() => null}
-      >
+      <AnimatePresence initial={false} mode="wait" onExitComplete={() => null}>
         {modalOpen && (
           <Modal handleClose={close}>
             <PortfolioPartial />

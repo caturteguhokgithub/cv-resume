@@ -101,15 +101,19 @@ const PortfolioPartial = ({ handleOpenModal }: IPortfolioMaster) => {
               flexDirection: "row",
             }}
           >
-            <Link href="https://www.linkedin.com/in/caturteguhoktavianto/">
-              <a target="_blank" rel="noopener noreferrer">
-                <strong>LINKEDIN</strong>
-              </a>
+            <Link
+              href="https://www.linkedin.com/in/caturteguhoktavianto/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <strong>LINKEDIN</strong>
             </Link>
-            <Link href="mailto: caturteguhok@gmail.com">
-              <a target="_blank" rel="noopener noreferrer">
-                <strong>EMAIL</strong>
-              </a>
+            <Link
+              href="mailto: caturteguhok@gmail.com"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <strong>EMAIL</strong>
             </Link>
           </div>
         </PortfolioItemContent>
