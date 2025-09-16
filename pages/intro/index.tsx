@@ -52,7 +52,7 @@ const IntroPage: NextPage = () => {
       document.removeEventListener("mouseup", onMouseUp);
     };
 
-    const onMouseMove = (e) => {
+    const onMouseMove = (e: MouseEvent) => {
       setPosition({ x: e.clientX, y: e.clientY });
     };
 

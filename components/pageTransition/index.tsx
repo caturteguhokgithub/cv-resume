@@ -1,7 +1,8 @@
-import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
+import { motion, AnimatePresence, useReducedMotion, Variants } from "framer-motion";
 import { useRouter } from "next/router";
+import { ReactNode } from "react";
 
-const variants = {
+const variants: Variants = {
  in: {
   scale: 0.8,
   y: 100,
@@ -47,15 +48,19 @@ const variants = {
  * Read the blog post here:
  * https://letsbuildui.dev/articles/animated-page-transitions-in-nextjs
  */
-const TransitionEffect3 = ({ children }) => {
+interface TransitionEffect3Props {
+  children: ReactNode;
+}
+
+const TransitionEffect3 = ({ children }: TransitionEffect3Props) => {
  const { asPath } = useRouter();
  const shouldReduceMotion = useReducedMotion();
 
  return (
-  <AnimatePresence initial={false} exitBeforeEnter>
+  <AnimatePresence initial={false} mode="wait">
    <motion.div
     key={asPath}
-    variants={!shouldReduceMotion ? variants : null}
+    variants={!shouldReduceMotion ? variants : undefined}
     initial="in"
     animate={["center", "scaleUp"]}
     exit={["scaleDown", "out"]}

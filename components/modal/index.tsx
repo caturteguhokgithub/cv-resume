@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import Backdrop from "./backdrop";
 import { useWindowSize } from "@utils/useWindowSize";
+import { ReactNode } from "react";
 
 const flip = {
   hidden: {
@@ -26,7 +27,12 @@ const flip = {
   },
 };
 
-const Modal = ({ handleClose, children }) => {
+interface ModalProps {
+  handleClose: () => void;
+  children: ReactNode;
+}
+
+const Modal = ({ handleClose, children }: ModalProps) => {
   const size = useWindowSize();
   const isMobile = size.width < 991.98;
 

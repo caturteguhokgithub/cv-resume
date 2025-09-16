@@ -284,7 +284,7 @@ const PortfolioPage: NextPage = () => {
       </WindowScroll>
       <AnimatePresence
         initial={false}
-        exitBeforeEnter={true}
+        mode="wait"
         onExitComplete={() => null}
       >
         {modalOpen && (

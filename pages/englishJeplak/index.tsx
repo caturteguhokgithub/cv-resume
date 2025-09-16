@@ -3,13 +3,13 @@ import { NextPage } from "next";
 import { dataEnId } from "@utils/dataEnglish";
 
 const EnglishJeplakPage: NextPage = () => {
- function capitalizeFirstLetter(string) {
+ function capitalizeFirstLetter(string: string) {
   return string.charAt(0).toUpperCase() + string.slice(1);
  }
 
  // GROUP DATA LIST ARRAY react.dev/learn/rendering-lists || Try out some challenges || 3. Extracting a list item component
 
- https: return (
+ return (
   <div className="mx-auto max-w-[1400px] text-stone-800 py-[60px]">
    <div>
     <h1 className="p-6 text-center text-6xl">English Jeplak</h1>

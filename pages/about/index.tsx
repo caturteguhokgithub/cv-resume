@@ -59,24 +59,22 @@ const AboutPage: NextPage = () => {
   </>
  );
 
- if (typeof window !== "undefined") {
-  var images = document.getElementsByClassName("contactColor");
-  var changeFrom = 200; // from which amount of scroll do you want the effect to appear ?
- }
+if (typeof window !== "undefined") {
+ const images = document.getElementsByClassName("contactColor");
+ const changeFrom = 200; // from which amount of scroll do you want the effect to appear ?
 
- if (typeof window !== "undefined") {
-  window.addEventListener("scroll", function () {
-   if (window.scrollY >= changeFrom) {
-    [].forEach.call(images, function (image) {
-     image.classList.add("contact");
-    });
-   } else {
-    [].forEach.call(images, function (image) {
-     image.classList.remove("contact");
-    });
-   }
-  });
- }
+ window.addEventListener("scroll", function () {
+  if (window.scrollY >= changeFrom) {
+   Array.from(images).forEach(function (image) {
+    (image as HTMLElement).classList.add("contact");
+   });
+  } else {
+   Array.from(images).forEach(function (image) {
+    (image as HTMLElement).classList.remove("contact");
+   });
+  }
+ });
+}
 
  const [qOne, setQOne] = useState(true);
  const [qTwo, setQTwo] = useState(false);
@@ -207,7 +205,7 @@ const AboutPage: NextPage = () => {
    </WindowScroll>
    <AnimatePresence
     initial={false}
-    exitBeforeEnter={true}
+    mode="wait"
     onExitComplete={() => null}
    >
     {modalOpen && (
