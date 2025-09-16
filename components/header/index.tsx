@@ -62,7 +62,11 @@ const HeaderPartial = ({ hovered, page, scrolled }: IProps) => {
         </TextAnimation>
       </FlexCenterStyled>
       <Link href={page === "about" ? "/portfolio" : "/about"}>
-        <HeaderLinkStyled scrolled={scrolled} hovered={hovered}>
+        <HeaderLinkStyled
+          href={page === "about" ? "/portfolio" : "/about"}
+          scrolled={scrolled}
+          hovered={hovered}
+        >
           {page === "about" ? "Portfolio" : "About"}
         </HeaderLinkStyled>
       </Link>

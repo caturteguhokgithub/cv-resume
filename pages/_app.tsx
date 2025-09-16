@@ -27,10 +27,7 @@ const App = ({ Component, pageProps }: AppProps) => {
           //   content="Catur Teguh Ok | CTOK Resume | Portfolio Resume Curriculum Vitae CV Indonesia UI Engineer User Interface Web Developer Software Developer"
           content="Experienced in designing & developing user interface of software applications & websites."
         />
-        <meta
-          property="image"
-          content="https://res.cloudinary.com/caturteguh/image/upload/v1728642049/caturteguhok/ylier1a2xoun3w6kyoia.png"
-        />
+        <meta property="image" content="/logo/ylier1a2xoun3w6kyoia.png" />
         <meta name="theme-color" content="#092c52" />
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -46,10 +43,7 @@ const App = ({ Component, pageProps }: AppProps) => {
           //   content="Catur Teguh Ok | CTOK Resume | Portfolio Resume Curriculum Vitae CV Indonesia UI Engineer User Interface Web Developer Software Developer"
           content="Experienced in designing and developing user interface of software applications and websites."
         />
-        <meta
-          property="og:image"
-          content="https://res.cloudinary.com/caturteguh/image/upload/v1728642049/caturteguhok/ylier1a2xoun3w6kyoia.png"
-        />
+        <meta property="og:image" content="/logo/ylier1a2xoun3w6kyoia.png" />
 
         <meta
           name="twitter:title"
@@ -61,24 +55,15 @@ const App = ({ Component, pageProps }: AppProps) => {
           //   content="User Interface Developer Engineer from Bekasi Indonesia"
           content="Experienced in designing and developing user interface of software applications and websites."
         />
-        <meta
-          name="twitter:image"
-          content="https://res.cloudinary.com/caturteguh/image/upload/v1728642049/caturteguhok/ylier1a2xoun3w6kyoia.png"
-        />
-        <meta
-          name="twitter:card"
-          content="https://res.cloudinary.com/caturteguh/image/upload/v1728642049/caturteguhok/ylier1a2xoun3w6kyoia.png"
-        />
+        <meta name="twitter:image" content="/logo/ylier1a2xoun3w6kyoia.png" />
+        <meta name="twitter:card" content="/logo/ylier1a2xoun3w6kyoia.png" />
         <meta
           name="google-site-verification"
           content="-_mVZYhrJRl5f432apqz7PUoJogGdV71YfY1zeyp08s"
         />
         <meta name="next-head-count" content="19" />
         {/* Favicon */}
-        <link
-          rel="icon"
-          href="https://res.cloudinary.com/caturteguh/image/upload/v1728642049/caturteguhok/ylier1a2xoun3w6kyoia.png"
-        />
+        <link rel="icon" href="/logo/ylier1a2xoun3w6kyoia.png" />
         {/* Fonts */}
         {/* <link
      rel="stylesheet"

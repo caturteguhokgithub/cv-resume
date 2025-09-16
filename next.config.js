@@ -1,7 +1,11 @@
-module.exports = {
-  images: {
-    domains: ["res.cloudinary.com"],
-    // formats: ["image/jpg", "image/jpeg", "image/png", "image/svg"],
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  typescript: {
+    ignoreBuildErrors: false,
   },
-  //   pageExtensions: ["page.tsx", "page.ts", "page.jsx", "page.js"],
+  eslint: {
+    ignoreDuringBuilds: false,
+  },
 };
+
+module.exports = nextConfig;

@@ -1,75 +1,39 @@
 {
   "compilerOptions": {
-    "allowSyntheticDefaultImports": true,
-    "target": "es2018",
-    "lib": [
-      "dom",
-      "dom.iterable",
-      "esnext"
-    ],
-    "sourceMap": true,
+    "target": "ES2020",
+    "lib": ["dom", "dom.iterable", "esnext"],
     "allowJs": true,
     "skipLibCheck": true,
-    "strict": false,
-    "forceConsistentCasingInFileNames": true,
-    "noEmit": false,
+    "strict": true,
+    "noEmit": true,
     "esModuleInterop": true,
     "module": "esnext",
     "moduleResolution": "node",
     "resolveJsonModule": true,
     "isolatedModules": true,
-    "noImplicitAny": false,
     "jsx": "preserve",
-    // "suppressImplicitAnyIndexErrors": true,
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
     "baseUrl": ".",
-    "noUnusedLocals": false,
     "paths": {
-      "@api/*": [
-        "./api/*"
-      ],
-      "@pages/*": [
-        "./pages/*"
-      ],
-      "@components": [
-        "./components/index.tsx"
-      ],
-      "@containers/*": [
-        "./containers/*"
-      ],
-      "@helpers/*": [
-        "./helpers/*"
-      ],
-      "@utils/*": [
-        "./utils/*"
-      ],
-      "@interfaces/*": [
-        "./interfaces/*"
-      ],
-      "@layouts": [
-        "./layouts/index.tsx"
-      ],
-      "@dummies": [
-        "./dummies/*"
-      ],
-      "@assets": [
-        "./assets/*"
-      ]
+      "@/*": ["./*"],
+      "@api/*": ["./api/*"],
+      "@pages/*": ["./pages/*"],
+      "@components": ["./components/index.tsx"],
+      "@containers/*": ["./containers/*"],
+      "@helpers/*": ["./helpers/*"],
+      "@utils/*": ["./utils/*"],
+      "@interfaces/*": ["./interfaces/*"],
+      "@layouts": ["./layouts/index.tsx"],
+      "@dummies": ["./dummies/*"],
+      "@assets": ["./public/*"]
     },
-    "outDir": "./dist/",
-    "incremental": true
+    "forceConsistentCasingInFileNames": true
   },
-  "exclude": [
-    "node_modules",
-    "build",
-    "scripts",
-    "acceptance-tests",
-    "webpack",
-    "jest",
-    "src/setupTests.ts"
-  ],
-  "include": [
-    "next-env.d.ts",
-    "**/*.ts",
-    "**/*.tsx"
-  ]
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  "exclude": ["node_modules"]
 }

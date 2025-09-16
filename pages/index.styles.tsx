@@ -115,8 +115,7 @@ export const Logo = styled.div({
   "& > div": {
     // backgroundImage: "url(https://i.ibb.co/bQtg6qx/smoke-bg.png)",
     // backgroundImage: "url(https://i.ibb.co/6sxrfm8/smoke.png)",
-    backgroundImage:
-      "url(https://res.cloudinary.com/caturteguh/image/upload/v1646918973/caturteguhok/smoke_vsiqsg.png)",
+    backgroundImage: "url(/logo/smoke_vsiqsg.png)",
     backgroundSize: "180%",
     backgroundRepeat: "no-repeat",
     backgroundPosition: "center",
@@ -128,8 +127,7 @@ export const Logo = styled.div({
       content: "''",
       width: "100%",
       height: "100%",
-      backgroundImage:
-        "url(https://res.cloudinary.com/caturteguh/image/upload/v1646918973/caturteguhok/logo-ctok_1_1_1_hlrvul.png)",
+      backgroundImage: "url(/logo/logo-ctok_1_1_1_hlrvul.png)",
       backgroundRepeat: "no-repeat",
       backgroundPosition: "center",
       backgroundSize: "24%",

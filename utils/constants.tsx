@@ -23,48 +23,42 @@ export const dataPortfolio = [
   id: 7,
   href: "https://web.gaspol.co.id/",
   company: "gaspol",
-  background:
-   "https://res.cloudinary.com/caturteguh/image/upload/v1720662059/caturteguhok/image_company/gaspol_gy2wfm.jpg",
+  background: "/image_company/gaspol_gy2wfm.jpg",
   logo: <GaspolLogo height={50} />,
  },
  {
   id: 6,
   href: "http://www.sportama.com/",
   company: "sportama",
-  background:
-   "https://res.cloudinary.com/caturteguh/image/upload/v1685444078/caturteguhok/image_company/sportama_hr685n.jpg",
+  background: "/image_company/sportama_hr685n.jpg",
   logo: <SportamaLogo />,
  },
  {
   id: 5,
   href: "https://afc-lifescience.com/",
   company: "afc",
-  background:
-   "https://res.cloudinary.com/caturteguh/image/upload/v1685347020/caturteguhok/image_company/afc_v3qg3v.jpg",
+  background: "/image_company/afc_v3qg3v.jpg",
   logo: <AfcLogo filllogo="white" fill="white" height={50} />,
  },
  {
   id: 4,
   href: "https://www.aravamandiri.com/",
   company: "arava",
-  background:
-   "https://res.cloudinary.com/caturteguh/image/upload/v1685346900/caturteguhok/image_company/arava_lxnq25.jpg",
+  background: "/image_company/arava_lxnq25.jpg",
   logo: <AravaLogo width={75} height={75} />,
  },
  {
   id: 3,
   href: "https://aresaprima.com/",
   company: "aresa",
-  background:
-   "https://res.cloudinary.com/caturteguh/image/upload/v1685693834/caturteguhok/image_company/aresa_iyvjeb.jpg",
+  background: "/image_company/aresa_iyvjeb.jpg",
   logo: <AresaLogo width={75} height={75} />,
  },
  {
   id: 2,
   href: "https://riswater.com/",
   company: "riswater",
-  background:
-   "https://res.cloudinary.com/caturteguh/image/upload/v1685699436/caturteguhok/image_company/riswater_lkye8g.jpg",
+  background: "/image_company/riswater_lkye8g.jpg",
   logo: <RiswaterLogo />,
  },
  //  {

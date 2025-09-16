@@ -172,7 +172,7 @@ const AboutPage: NextPage = () => {
       {describeUi}
       <HeaderLinkStyled showAbout hovered={hovered}>
        <a
-        href="https://res.cloudinary.com/caturteguh/image/upload/v1706876039/caturteguhok/xmwjrismahoaukexjou3.pdf"
+        href="/logo/xmwjrismahoaukexjou3.pdf"
         target="_blank"
        >
         Download Resume
@@ -196,7 +196,7 @@ const AboutPage: NextPage = () => {
      <HeaderPartial page="about" scrolled={scrolled} />
      <PhotoStyled>
       <img
-       src="https://res.cloudinary.com/caturteguh/image/upload/v1692326204/caturteguhok/photo-ctok-shadow_w4ucn7.webp"
+       src="/logo/photo-ctok-shadow_w4ucn7.webp"
        alt="caturteguhok.com"
        width="65%"
        className="contactColor"
