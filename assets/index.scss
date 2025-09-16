@@ -1,3 +1,4 @@
+@use "sass:color";
 @import "@fortawesome/fontawesome-free/css/fontawesome.min.css";
 
 @keyframes fade-in {
@@ -90,7 +91,7 @@
   position: fixed;
   bottom: 0;
   padding: 40px 20px;
-  background: lighten(#dedede, 10%);
+  background: color.adjust(#dedede, $lightness: 10%);
   text-align: left;
   box-shadow: 0px 0px 38px rgba(0, 0, 0, 0.2);
   max-width: 720px;

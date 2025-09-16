@@ -6,6 +6,7 @@ const nextConfig = {
   eslint: {
     ignoreDuringBuilds: false,
   },
+  outputFileTracingRoot: __dirname,
 };
 
 module.exports = nextConfig;
