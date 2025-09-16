@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { NextPage } from "next";
+import Image from "next/image";
 import {
   Container,
   ContentWrapperStyled,
@@ -83,7 +84,14 @@ const ProjectItem = ({
             onMouseLeave={hideShowButton}
             onClick={toggleShowButton}
           >
-            <img src={background} alt="caturteguhok" />
+            <Image
+              src={background}
+              alt={`${company} project background`}
+              fill
+              style={{ objectFit: "cover" }}
+              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+              priority={false}
+            />
             {logo}
 
             <MaximizeStyled
@@ -146,7 +154,14 @@ const ProjectItem = ({
             onMouseEnter={handleMouseEnter}
             onMouseLeave={handleMouseLeave}
           >
-            <img src={background} alt="caturteguhok" />
+            <Image
+              src={background}
+              alt={`${company} project background`}
+              fill
+              style={{ objectFit: "cover" }}
+              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+              priority={false}
+            />
             {logo}
           </ProjectItemStyled>
         </Link>

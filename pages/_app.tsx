@@ -75,19 +75,7 @@ const App = ({ Component, pageProps }: AppProps) => {
         {/* Favicon */}
         <link rel="icon" href="/logo/ylier1a2xoun3w6kyoia.png" />
         {/* Fonts */}
-        {/* <link
-     rel="stylesheet"
-     type="text/css"
-     href="https://static.bmdstatic.com/sf/assets/fonts/geomanist/geomanist-webfont.css"
-    /> */}
-        {/* <link
-     href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap"
-     rel="stylesheet"
-    />
-    <link
-     href="https://fonts.googleapis.com/css2?family=Gugi&display=swap"
-     rel="stylesheet"
-    /> */}
+        {/* Unused font imports removed for better performance */}
         {/* <script src="@fortawesome/fontawesome-free/js/brands.js" /> */}
       </Head>
       {/* <TransitionEffect3> */}

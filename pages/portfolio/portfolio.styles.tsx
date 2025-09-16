@@ -192,6 +192,13 @@ export const ProjectItemStyled = styled.div<IProps>(
         position: "relative",
         zIndex: 1,
       },
+      // Next.js Image component styles
+      "& > div": {
+        opacity: 0,
+        transform: "scale(1.1)",
+        transition: "transform 1s, opacity 1s",
+        zIndex: 1,
+      },
       "&:after": {
         content: "''",
         width: "100%",
