@@ -1,4 +1,4 @@
-@import '@fortawesome/fontawesome-free/css/fontawesome.min.css';
+@import "@fortawesome/fontawesome-free/css/fontawesome.min.css";
 @keyframes fade-in {
   0% {
     opacity: 0;
@@ -31,6 +31,30 @@
     margin-top: 0;
   }
 }
+.plus-more {
+  margin: 100px;
+  display: block;
+  width: 22px;
+  height: 22px;
+  background: white;
+  cursor: pointer;
+  box-shadow: 0 0 0 rgba(204, 169, 44, 0.9);
+  animation: plus-animation 2s infinite;
+  position: absolute !important;
+  top: 0;
+}
+
+@keyframes plus-animation {
+  0% {
+    box-shadow: 0 0 0 0 rgba(204, 169, 44, 0.9);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(204, 169, 44, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(204, 169, 44, 0);
+  }
+}
 .modal__overlay {
   position: fixed;
   top: 0;
@@ -56,7 +80,7 @@
   position: fixed;
   bottom: 0;
   padding: 40px 20px;
-  background: #f8f8f8;
+  background: rgb(247.5, 247.5, 247.5);
   text-align: left;
   box-shadow: 0px 0px 38px rgba(0, 0, 0, 0.2);
   max-width: 720px;
