@@ -17,7 +17,7 @@ const IntroPartial: NextPage = () => {
       focused in Computer Science from Institut Pertanian Bogor (IPB). */}
       Experienced Web Developer with a demonstrated history of working in the
       design industry. Skilled in Reactjs, HTML, SASS, and Web Development.
-      Strong engineering professional with a Bachelor's Degree focused in
+      Strong engineering professional with a {"Bachelor's Degree"} focused in
       Computer Science from Institut Pertanian Bogor (IPB).
      </p>
     </div>

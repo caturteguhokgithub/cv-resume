@@ -1,5 +1,6 @@
 import React from "react";
 import { NextPage } from "next";
+import Link from "next/link";
 import Layout from "../index.styles";
 import IntroStyled, {
   BackgroundAnimationStyled,
@@ -20,8 +21,6 @@ const IntroPage: NextPage = () => {
   };
 
   const Cursor = () => {
-    if (typeof navigator !== "undefined" && isMobile()) return null;
-
     const [position, setPosition] = useState({ x: 0, y: 0 });
     const [clicked, setClicked] = useState(false);
     const [linkHovered, setLinkHovered] = useState(false);
@@ -35,6 +34,8 @@ const IntroPage: NextPage = () => {
       handleLinkHoverEvents();
       return () => removeEventListeners();
     }, []);
+
+    if (typeof navigator !== "undefined" && isMobile()) return null;
 
     const addEventListeners = () => {
       document.addEventListener("mousemove", onMouseMove);
@@ -189,10 +190,10 @@ const IntroPage: NextPage = () => {
                               </li>
                               <li onClick={() => setClass("inactive")}>
                                 <p>Hi</p>
-                                <p>I'm</p>
+                                <p>{"I'm"}</p>
                               </li>
                               <li onClick={() => setClass("inactive")}>
-                                <p>I'm</p>
+                                <p>{"I'm"}</p>
                                 <p>Catur</p>
                               </li>
                               <li onClick={() => setClass("inactive")}>
@@ -215,7 +216,7 @@ const IntroPage: NextPage = () => {
                                 <p>&nbsp;</p>
                                 <p>
                                   Please have a seat &{" "}
-                                  <a
+                                  <Link
                                     data-tip
                                     data-for="happyFace"
                                     // onClick={() => setClass("active")}
@@ -223,7 +224,7 @@ const IntroPage: NextPage = () => {
                                     className="neon"
                                   >
                                     enjoy my resume
-                                  </a>
+                                  </Link>
                                   {/* <ReactTooltip id="happyFace" type="error" place="bottom">
                   <span>Show happy face</span>
                  </ReactTooltip> */}

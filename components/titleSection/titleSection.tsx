@@ -1,10 +1,10 @@
 import React from "react";
 import { TitleHeading, WithBackground } from "./titleSection.styles";
-import { Icon } from "@blueprintjs/core";
+import { Icon, IconName } from "@blueprintjs/core";
 
 export interface ITitle {
  title?: string;
- iconName?: any;
+ iconName?: IconName;
  withBg?: boolean;
 }
 

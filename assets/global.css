@@ -1,8 +1,6 @@
 /* Fonts are now loaded in _document.tsx for better performance */
 
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
 
 html *,
 body * {

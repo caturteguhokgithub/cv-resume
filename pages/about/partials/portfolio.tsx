@@ -15,7 +15,7 @@ type IPortfolio = {
 };
 
 type IPortfolioMaster = {
-  handleOpenModal?: any;
+  handleOpenModal?: () => void;
 };
 
 const Portfolio = ({ title, children, viewMore }: IPortfolio) => {
@@ -41,8 +41,8 @@ const PortfolioPartial = ({ handleOpenModal }: IPortfolioMaster) => {
                 Institut Pertanian Bogor (IPB), <span>2011 - 2015</span>
               </strong>
               <span>
-                Bachelor's Degree, <span>Field of Study</span> Computer Science,{" "}
-                <span>Grade-A</span>
+                {"Bachelor's Degree"}, <span>Field of Study</span> Computer
+                Science, <span>Grade-A</span>
               </span>
             </div>
           </PortfolioItemContent>
@@ -52,7 +52,7 @@ const PortfolioPartial = ({ handleOpenModal }: IPortfolioMaster) => {
                 Akademi Bina Insani, <span>2004 - 2007</span>
               </strong>
               <span>
-                Associate's Degree, <span>Field of Study</span>{" "}
+                {"Associate's Degree"}, <span>Field of Study</span>{" "}
                 Computer/Information Technology Administration and Management,{" "}
                 <span>Grade-B</span>
               </span>
@@ -77,19 +77,27 @@ const PortfolioPartial = ({ handleOpenModal }: IPortfolioMaster) => {
           <PortfolioItemContent>
             <div>
               <strong>
+                PT CMA, <span>2025 - 2026</span>
+              </strong>
+              <span>Frontend UI Dev</span>
+            </div>
+          </PortfolioItemContent>
+          <PortfolioItemContent>
+            <div>
+              <strong>
                 PT Bhinneka Mentaridimensi, <span>2019 - 2023</span>
               </strong>
               <span>UI Engineer</span>
             </div>
           </PortfolioItemContent>
-          <PortfolioItemContent>
+          {/* <PortfolioItemContent>
             <div>
               <strong>
                 PT Aerofood ACS, <span>2017 - 2019</span>
               </strong>
               <span>UI/UX Designer</span>
             </div>
-          </PortfolioItemContent>
+          </PortfolioItemContent> */}
         </>
       </Portfolio>
       <Portfolio title="Contact">

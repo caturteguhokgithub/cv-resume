@@ -8,7 +8,7 @@ const mq = facepaint(breakpoints.map((bp) => `@media (max-width: ${bp}px)`));
 interface IProps {
  scrolled?: boolean;
  hovered?: string;
- props?: any;
+ props?: Record<string, unknown>;
 }
 
 export const Layout = styled.main<IProps>(({ hovered }) => ({

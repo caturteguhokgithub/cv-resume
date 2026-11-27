@@ -21,7 +21,7 @@ const HeaderPartial = ({ hovered, page, scrolled }: IProps) => {
   const [activeHover, setActiveHover] = useState(false);
 
   useEffect(() => {
-    let timerHover = setTimeout(() => setActiveHover(true), 1000);
+    const timerHover = setTimeout(() => setActiveHover(true), 1000);
     return () => {
       clearTimeout(timerHover);
     };

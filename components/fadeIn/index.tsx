@@ -1,16 +1,19 @@
 import React from "react";
 
-export const FadeInSection = (props: any) => {
+export const FadeInSection = (props: { children?: React.ReactNode; className?: string }) => {
   const [isVisible, setVisible] = React.useState(false);
   const { className } = props;
 
-  const domRef: any = React.useRef<null>(null);
+  const domRef = React.useRef<HTMLDivElement>(null);
 
   React.useEffect(() => {
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => setVisible(entry.isIntersecting));
     });
-    observer.observe(domRef.current);
+    if (domRef.current) {
+      observer.observe(domRef.current);
+    }
+    return () => observer.disconnect();
   }, []);
   return (
     <div

@@ -8,15 +8,15 @@ import {
 import { Icon } from "@blueprintjs/core";
 
 export interface ITimeline {
- left?: boolean | any;
- right?: boolean | any;
+ left?: boolean;
+ right?: boolean;
  year?: string;
- title?: any;
+ title?: React.ReactNode;
  desc?: string;
- link?: any;
+ link?: string;
  dateFrom?: string;
  dateTo?: string;
- currentTo?: any;
+ currentTo?: boolean;
  location?: string;
  deactiveProject?: boolean;
 }

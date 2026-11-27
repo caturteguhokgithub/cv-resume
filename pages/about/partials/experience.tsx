@@ -28,8 +28,10 @@ const ExperiencePartial: NextPage = () => {
         <EventStyled>
           <EventItemStyled isFirst>
             <div>
-              <h2 style={{ textTransform: "uppercase" }}>PT BAIK</h2>
-              <h3 style={{ whiteSpace: "nowrap" }}>Freelancer UI & Frontend</h3>
+              <h2 style={{ textTransform: "uppercase" }}>
+                PT Creative Mobile Adventure (Boost)
+              </h2>
+              <h3 style={{ whiteSpace: "nowrap" }}>Frontend UI Developer</h3>
             </div>
           </EventItemStyled>
           <span />
@@ -38,7 +40,7 @@ const ExperiencePartial: NextPage = () => {
           <svg height="20" width="20">
             <circle cx="10" cy="11" r="5" fill="black" />
           </svg>
-          <YearStyled isFirst>2023</YearStyled>
+          <YearStyled isFirst>2025</YearStyled>
         </EventStyled>
         {dataExperience.map(({ id, company, position, date, year }) => (
           <>

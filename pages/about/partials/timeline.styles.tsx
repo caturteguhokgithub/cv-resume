@@ -9,7 +9,7 @@ const mq = facepaint(breakpoints.map((bp) => `@media (maxWidth: ${bp}px)`));
 interface IProps {
   scrolled?: boolean;
   hovered?: string;
-  props?: any;
+  props?: unknown;
   isOdd?: boolean;
   isFirst?: boolean;
   isPortfolio?: boolean;
@@ -95,6 +95,7 @@ export const EventItemStyled = styled.div<IProps>(
     bottom: 36,
     left: "50%",
     userSelect: "none",
+    minWidth: "120px",
 
     ...(isOdd && {
       top: 36,
@@ -189,7 +190,7 @@ export const EventItemStyled = styled.div<IProps>(
           },
         },
       }),
-  })
+  }),
 );
 
 export const PortfolioHoverItem = styled.div<IProps>(({ hasUrl }) => ({
@@ -325,7 +326,7 @@ export const YearStyled = styled.span<IProps>(
     ...(isFirst && {
       color: "black",
     }),
-  })
+  }),
 );
 
 export default TimelineWrapperStyled;

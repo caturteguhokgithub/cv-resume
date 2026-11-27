@@ -21,7 +21,7 @@ const EducationPartial: NextPage = () => {
     2004 – 2007
    </code>
    <p>
-    Associate's Degree, <em>Field of Study</em>{" "}
+    {"Associate's Degree"}, <em>Field of Study</em>{" "}
     <strong>
      Computer/Information Technology Administration and Management
     </strong>
@@ -51,7 +51,7 @@ const EducationPartial: NextPage = () => {
     2011 – 2015
    </code>
    <p>
-    Bachelor's Degree, <em>Field of Study</em> <strong>Computer Science</strong>
+    {"Bachelor's Degree"}, <em>Field of Study</em> <strong>Computer Science</strong>
     , Grade-A
    </p>
    <p>

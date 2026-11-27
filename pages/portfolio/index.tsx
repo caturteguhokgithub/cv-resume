@@ -21,13 +21,15 @@ import { AnimatePresence } from "framer-motion";
 import Modal from "components/modal";
 import PortfolioPartial from "./partials/portfolio";
 import { MaximizeIcon } from "components/icon";
+import AnimatedLogo from "@/components/motion/logo";
 
 type IProject = {
   company: string;
   background: string;
-  logo?: any;
-  handleMouseEnter?: any;
-  handleMouseLeave?: any;
+  logo?: React.ReactNode;
+  logoImg?: string;
+  handleMouseEnter?: () => void;
+  handleMouseLeave?: () => void;
   href?: string;
 };
 
@@ -35,6 +37,7 @@ const ProjectItem = ({
   company,
   background,
   logo,
+  logoImg,
   handleMouseEnter,
   handleMouseLeave,
   href,
@@ -163,6 +166,16 @@ const ProjectItem = ({
               priority={false}
             />
             {logo}
+            {logoImg && (
+              <Image
+                src={logoImg}
+                alt={`${company} logo`}
+                fill
+                style={{ objectFit: "cover" }}
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                priority={false}
+              />
+            )}
           </ProjectItemStyled>
         </Link>
       )}
@@ -211,6 +224,9 @@ const PortfolioPage: NextPage = () => {
       <WindowScroll scrolled={scrolled}>
         <Layout hovered={hovered} showHome={showHomePage}>
           <HeaderPartial page="portfolio" scrolled={scrolled} />
+          {/* <div className="fixed left-[50%] text-center p-10 m-10">
+            <AnimatedLogo size={300} />
+          </div> */}
           <QuoteWrapperStyled>
             <Container>
               {qOne && (
@@ -220,7 +236,7 @@ const PortfolioPage: NextPage = () => {
                   onMouseEnter={handleQTwo}
                 >
                   <span>You</span>&nbsp;
-                  <span>don't</span>&nbsp;
+                  <span>{"don't"}</span>&nbsp;
                   <span>have</span>&nbsp;
                   <span>to</span>&nbsp;
                   <span>be</span>&nbsp;
@@ -283,7 +299,7 @@ const PortfolioPage: NextPage = () => {
                       handleMouseEnter={() => handleMouseEnter(company)}
                       handleMouseLeave={() => handleMouseLeave("")}
                     />
-                  )
+                  ),
                 )}
               </WrapperStyled>
               <MorePortfolioButton scrolled={scrolled} onClick={open}>

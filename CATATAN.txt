@@ -1,0 +1,64 @@
+================================================================================
+CATATAN PERUBAHAN CLEANYOURTV & DEBLOAT MI TV (MODEL: MiTV-MOSR1)
+Waktu Pengerjaan Terakhir: 31 Oktober 2026
+IP Perangkat: 192.168.0.106:5555
+================================================================================
+
+1. LAUNCHER UTAMA AKTIF:
+   - Nama Paket: com.gathin.tvhome (CleanYourTV Launcher v3.2 Customized)
+   - Tampilan Dashboard:
+     * Header Kiri: Jam digital besar di samping kiri dengan pembatas vertikal halus.
+     * Teks Header Kanan Jam:
+       - Baris 1: "Guftisahin's MiTV"
+       - Baris 2: Hari dan Tanggal ("Saturday 31 October")
+     * Header Kanan (Tombol Menu):
+       - 3 tombol frosted glass berbentuk bulat icon-only (tanpa label teks "Inputs", "Acanma", "Settings").
+       - Posisi vertikal sejajar tengah sempurna (center / middle vertical) dengan blok Jam.
+     * Jadwal Sholat Terintegrasi Penuh:
+       - 5 waktu sholat (Subuh, Dzuhur, Ashar, Maghrib, Isya) dengan font besar 24sp.
+       - Highlight kapsul waktu sholat aktif/berikutnya + hitung mundur real-time di kapsul kanan.
+       - Lokasi: Metland Cibitung, Cluster Pesona Ellada (Kemenag RI method 20).
+       - Push Notification & Suara Adzan Masuk Waktu Sholat:
+         * Saat waktu sholat tiba (Subuh, Dzuhur, Ashar, Maghrib, Isya):
+           - Menampilkan Heads-up Push Notification card mengambang dengan icon bulan sabit, nama sholat, jam, dan lokasi.
+           - Push notification otomatis tertutup sendiri (auto close) setelah 5 detik.
+           - Memutar suara lantunan Adzan Takbir 2x ("Allahu Akbar, Allahu Akbar") melalui speaker TV.
+           - Mengirimkan Android System Notification dengan prioritas tinggi yang auto-dismiss 5 detik.
+     * 2 Kolom Mutiara Hikmah Islami (Di Bawah Jadwal Sholat):
+       - Kolom Kiri: Terjemahan Ayat Al-Qur'an (Bahasa Indonesia Kemenag RI) + Nama Surat & Nomor Ayat.
+       - Kolom Kanan: Terjemahan Hadits Shahih + Nama Perawi & Nomor Hadits (Bukhari, Muslim, Tirmidzi, Arbain Nawawi).
+       - Database Terbuka & Kaya (Online & Offline):
+         * Offline Base: 300 Ayat Al-Qur'an + 104 Hadits Shahih tertanam di APK (assets/islamic_quotes.json).
+         * Background Online Updater: Mengambil data baru secara otomatis dari API online (equran.id & hadis-api-id.vercel.app) saat TV terhubung internet dan menyimpannya di cache lokal (islamic_quotes_cache.json).
+       - Algoritma Anti-Ulang (Guaranteed No-Repeat / Shuffled Deck):
+         * Setiap ayat dan hadits diacak dalam satu siklus (deck playlist).
+         * Seluruh ratusan ayat & hadits dijamin tampil 1 kali penuh sebelum ada pengulangan (total siklus > 30 jam penayangan).
+         * Posisi urutan (pointer) tersimpan permanen di SharedPreferences, sehingga TV dimatikan/dihidupkan kembali tidak mengulang ayat/hadits yang baru saja tayang.
+     * Wallpaper Background: 14 gambar pemandangan alam beresolusi tinggi dengan rotasi otomatis setiap 5 menit (transisi halus, dock frosted glass).
+   - Konfigurasi Dock & Layout Baris:
+     * Ukuran tile/ikon diperkecil secara proporsional sehingga 1 baris memuat 5 aplikasi sekaligus tanpa scrolling (columns = 5).
+     * Susunan 5 Aplikasi: YouTube, Netflix, DopamineTV, Prayer Times, Google Play Store.
+     * Tidak ada scrolling horizontal maupun vertikal, tidak ada kartu yang terpotong di bagian bawah.
+   - Aplikasi Tambahan:
+     * Dopamine TV (com.dopaminetv v1.0.8) - Versi Android TV resmi dengan Leanback Banner neon, terhubung dan disematkan di dock utama.
+   - Aplikasi Disembunyikan (Hidden/Disabled): File Explorer, ExpressVPN, LiveTV, Media Player, Quick Search.
+   - InputKeyService: Aktif untuk peralihan input HDMI cepat.
+
+2. SCREENSAVER (DAYDREAM):
+   - Layanan Screensaver Utama: com.majnioui.tv.prayer/.PrayerDream
+   - Tampilan: Fullscreen Jadwal Sholat Terkini (Metland Cibitung, hitung mundur sholat berikutnya, kalender Masehi & Hijriah, 6 kartu waktu sholat berukuran besar).
+   - Bangun seketika pada tombol remote apa saja.
+
+3. STATUS VERIFIKASI BUILD & SECURITY:
+   - Toolchain: JDK 17 (Adoptium 17.0.19.10) + Android SDK Platform 34 + Build-Tools 34.0.0
+   - Gradle Wrapper Checksum: 498495120a03b9a6ab5d155f5de3c8f0d986a449153702fb80fc80e134484f17 (Resmi Gradle 8.9)
+
+4. PERLINDUNGAN JARINGAN & FITUR CORE (100% UTUH):
+   - Wi-Fi milik android.uid.system:1000 tidak terputus dan tetap stabil
+   - Remote Bluetooth (com.mi.bluetooth, com.android.bluetooth) aktif normal
+   - Audio Dolby Digital Decoder aktif
+   - Siaran Antena Fisik (Live TV) & Pemutar Media USB Flashdisk aktif di grid launcher
+
+5. CARA RESTORE:
+   Jalankan file "restore.bat" untuk mengembalikan launcher bawaan Google dan seluruh aplikasi.
+================================================================================

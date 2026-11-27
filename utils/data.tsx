@@ -1,5 +1,11 @@
 export const dataPortfolioJob = [
   {
+    company: "Pixodiary",
+    url: "https://pixodiary.vercel.app/",
+    year: "2026",
+    based: ["NextJS", "Tailwind", "GSAP", "Motion"],
+  },
+  {
     company: "BNext",
     url: "https://bgv-one.vercel.app/en",
     year: "2025",
@@ -288,34 +294,41 @@ export const dataPortfolioJob = [
 export const dataExperience = [
   {
     id: 1,
+    company: "PT BAIK",
+    position: "Freelancer UI & Frontend",
+    date: "Aug 2023 - 2025",
+    year: "2025",
+  },
+  {
+    id: 2,
     company: "PT Bhinneka Mentaridimensi",
     position: "UI Engineer",
     date: "Jan 2019 - April 2023",
     year: "2019",
   },
   {
-    id: 2,
+    id: 3,
     company: "PT Aerofood ACS",
     position: "UI/UX Designer",
     date: "Nov 2017 - Jan 2019",
     year: "2017",
   },
   {
-    id: 3,
+    id: 4,
     company: "PT Bio Organik Nusantara",
     position: "Web Developer",
     date: "Aug 2015 - Nov 2017",
     year: "2015",
   },
   {
-    id: 4,
+    id: 5,
     company: "PT Trans Global Solution",
     position: "Front End Developer",
     date: "Apr 2015 - Jul 2015",
     year: "2015",
   },
   {
-    id: 5,
+    id: 6,
     company: (
       <>
         ICCTF Project
@@ -328,7 +341,7 @@ export const dataExperience = [
     year: "2013",
   },
   {
-    id: 6,
+    id: 7,
     company: (
       <>
         PT Nusa Consultants
@@ -341,7 +354,7 @@ export const dataExperience = [
     year: "2010",
   },
   {
-    id: 7,
+    id: 8,
     company: (
       <>
         Project Resources Services
@@ -354,7 +367,7 @@ export const dataExperience = [
     year: "2010",
   },
   {
-    id: 8,
+    id: 9,
     company: (
       <>
         PT Rasicipta Consultama
@@ -367,14 +380,14 @@ export const dataExperience = [
     year: "2009",
   },
   {
-    id: 9,
+    id: 10,
     company: "PT NOK Indonesia",
     position: "Senior Clerk",
     date: "Jul 2008 - Oct 2008",
     year: "2008",
   },
   {
-    id: 10,
+    id: 11,
     company: "CV Surya Motor",
     position: "Assistant Chief Claims",
     date: "Jun 2006 - Jul 2008",

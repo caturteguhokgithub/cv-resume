@@ -10,7 +10,7 @@ interface IProps {
   scrolled?: boolean;
   scrolledAbout?: boolean;
   hovered?: string;
-  props?: any;
+  props?: Record<string, unknown>;
   showAbout?: boolean;
   showHome?: boolean;
   backgroundImage?: string;

@@ -9,7 +9,7 @@ const mq = facepaint(breakpoints.map((bp) => `@media (max-width: ${bp}px)`));
 interface IProps {
   scrolled?: boolean;
   hovered?: string;
-  props?: any;
+  props?: unknown;
 }
 
 export const slideAnimate = keyframes({

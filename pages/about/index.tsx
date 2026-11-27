@@ -90,7 +90,7 @@ const AboutPage: NextPage = () => {
   };
 
   const InterSectionComponent: React.ReactNode[] = [
-    <QuoteWrapperStyled>
+    <QuoteWrapperStyled key="quote">
       <Container>
         {qOne && (
           <QuoteHeadingStyled
@@ -132,7 +132,7 @@ const AboutPage: NextPage = () => {
         )}
       </Container>
     </QuoteWrapperStyled>,
-    <ContentWrapperStyled showAbout>
+    <ContentWrapperStyled showAbout key="content">
       <Container>
         <DescribeWrapperStyled>
           <DescStyled>
